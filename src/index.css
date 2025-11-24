@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: #ffffff;
+  background-color: #0f0f0f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Hazard Tape Class */
+.bg-hazard-tape {
+  background-image: repeating-linear-gradient(
+    45deg,
+    #FACC15,
+    #FACC15 20px,
+    #0f0f0f 20px,
+    #0f0f0f 40px
+  );
+}
+
+/* Scrollbar Styling for Industrial feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FACC15;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F97316;
+}
